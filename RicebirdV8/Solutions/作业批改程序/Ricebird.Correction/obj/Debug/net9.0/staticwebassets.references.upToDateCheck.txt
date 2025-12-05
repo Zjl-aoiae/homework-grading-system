@@ -1,0 +1,13 @@
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Clients\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Cms\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Configuration\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Diagnostics\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.FileStorage\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Scedule\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Security\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.ShortUrls\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Sms\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Wechat\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Modules\Ricebird.Misc\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Modules\Ricebird.Organizations\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Ricebird.Framework\obj\Debug\net9.0\staticwebassets.build.json

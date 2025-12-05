@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\read.me||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\read.me||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042B57B3-67F6-172A-C60C-D276EA3207BE}|..\\..\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\modules\\ricebird.organizations\\organizationmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042B57B3-67F6-172A-C60C-D276EA3207BE}|..\\..\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\modules\\ricebird.organizations\\ricebird.organizations.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38CC742-DCCA-474D-4380-ACE56E39AF67}|..\\..\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.wechat\\wechatmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38CC742-DCCA-474D-4380-ACE56E39AF67}|..\\..\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.wechat\\ricebird.wechat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FFDA78-6DC2-E59E-38F5-DA05C043ED98}|..\\..\\Cores\\Ricebird.Sms\\Ricebird.Sms.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.sms\\smsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B884AAE-1830-8AFC-44C9-BBAF76C281F3}|..\\..\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.shorturls\\shorturlmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED8A628A-32D2-168A-0984-F0A878EBF44B}|..\\..\\Cores\\Ricebird.Security\\Ricebird.Security.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.security\\securitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC779BFB-D0D4-7BF5-0DB1-29F063E83195}|..\\..\\Cores\\Ricebird.Scedule\\Ricebird.Scedules.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.scedule\\schedulemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82A8B602-951C-8C69-37EB-BCD28A59C66A}|..\\..\\Cores\\Ricebird.FileStorage\\Ricebird.FileStorage.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.filestorage\\filestoragemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C4BBCB-6535-41B0-4083-CC9336434A90}|..\\..\\Cores\\Ricebird.Diagnostics\\Ricebird.Diagnostics.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.diagnostics\\diagnosticmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BD6AE8F-D9A3-506A-F6E7-90AC0991447D}|..\\..\\Cores\\Ricebird.Configuration\\Ricebird.Configuration.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.configuration\\configurationmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025F0D6F-C1B4-4013-775D-542D22FDD0AD}|..\\..\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.cms\\cmsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025F0D6F-C1B4-4013-775D-542D22FDD0AD}|..\\..\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.cms\\permissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FA7D7A-1FEF-356D-3B92-8F8C5E42E629}|..\\..\\Cores\\Ricebird.Clients\\Ricebird.Clients.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\cores\\ricebird.clients\\clientsmodules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\configs\\framework.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\configs\\framework.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\controllers\\installcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\controllers\\installcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\configs\\ipregions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\configs\\ipregions.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\migrations\\app\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\migrations\\app\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\ricebirdv8\\solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\ricebird.correction\\migrations\\diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}|Ricebird.Correction\\Ricebird.Correction.csproj|solutionrelative:ricebird.correction\\migrations\\diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 149,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrganizationModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Modules\\Ricebird.Organizations\\OrganizationModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Organizations\\OrganizationModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Modules\\Ricebird.Organizations\\OrganizationModule.cs",
+              "RelativeToolTip": "..\\..\\Modules\\Ricebird.Organizations\\OrganizationModule.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:32:04.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ricebird.Organizations.csproj",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj",
+              "RelativeToolTip": "..\\..\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T13:32:00.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WechatModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Wechat\\WechatModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Wechat\\WechatModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Wechat\\WechatModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Wechat\\WechatModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:31:38.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ricebird.Wechat.csproj",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T13:31:35.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SmsModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Sms\\SmsModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Sms\\SmsModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Sms\\SmsModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Sms\\SmsModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:31:23.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShortUrlModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\ShortUrlModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.ShortUrls\\ShortUrlModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\ShortUrlModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.ShortUrls\\ShortUrlModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:30:58.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SecurityModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Security\\SecurityModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Security\\SecurityModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Security\\SecurityModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Security\\SecurityModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:30:49.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScheduleModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Scedule\\ScheduleModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Scedule\\ScheduleModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Scedule\\ScheduleModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Scedule\\ScheduleModule.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:30:34.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileStorageModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.FileStorage\\FileStorageModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.FileStorage\\FileStorageModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.FileStorage\\FileStorageModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.FileStorage\\FileStorageModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:30:23.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DiagnosticModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\DiagnosticModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Diagnostics\\DiagnosticModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\DiagnosticModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Diagnostics\\DiagnosticModule.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:30:08.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfigurationModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Configuration\\ConfigurationModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Configuration\\ConfigurationModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Configuration\\ConfigurationModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Configuration\\ConfigurationModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:29:51.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CmsModule.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Cms\\CmsModule.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Cms\\CmsModule.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Cms\\CmsModule.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Cms\\CmsModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:29:29.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Permissions.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Cms\\Permissions.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Cms\\Permissions.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Cms\\Permissions.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Cms\\Permissions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:29:26.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientsModules.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Clients\\ClientsModules.cs",
+              "RelativeDocumentMoniker": "..\\..\\Cores\\Ricebird.Clients\\ClientsModules.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Cores\\Ricebird.Clients\\ClientsModules.cs",
+              "RelativeToolTip": "..\\..\\Cores\\Ricebird.Clients\\ClientsModules.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:29:01.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InstallController.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Controllers\\InstallController.cs",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Controllers\\InstallController.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Controllers\\InstallController.cs",
+              "RelativeToolTip": "Ricebird.Correction\\Controllers\\InstallController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:31:41.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Program.cs",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Program.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Program.cs",
+              "RelativeToolTip": "Ricebird.Correction\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:23:32.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Migrations\\Diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Migrations\\Diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Migrations\\Diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "RelativeToolTip": "Ricebird.Correction\\Migrations\\Diagnostic\\20251028122017_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:20:17.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Migrations\\App\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Migrations\\App\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Migrations\\App\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "RelativeToolTip": "Ricebird.Correction\\Migrations\\App\\20251028121952_\u521D\u59CB\u5316\u6570\u636E\u5E93.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:19:52.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "framework.json",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Configs\\framework.json",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Configs\\framework.json",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Configs\\framework.json",
+              "RelativeToolTip": "Ricebird.Correction\\Configs\\framework.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T11:58:26.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ipRegions.json",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Configs\\ipRegions.json",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Configs\\ipRegions.json",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Configs\\ipRegions.json",
+              "RelativeToolTip": "Ricebird.Correction\\Configs\\ipRegions.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T11:54:15.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Read.me",
+              "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Read.me",
+              "RelativeDocumentMoniker": "Ricebird.Correction\\Read.me",
+              "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\Ricebird.Correction\\Read.me",
+              "RelativeToolTip": "Ricebird.Correction\\Read.me",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-28T11:52:00.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
