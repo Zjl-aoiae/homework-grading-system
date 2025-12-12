@@ -33,7 +33,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ricebird.Framework", "..\..
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ricebird.Correction", "Ricebird.Correction\Ricebird.Correction.csproj", "{EF939DD0-5B1D-4B63-B452-E41A04DC2E41}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ricebird.Misc", "..\..\Modules\Ricebird.Misc\Ricebird.Misc.csproj", "{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ricebird.Homework", "..\..\Modules\Ricebird.Misc\Ricebird.Homework.csproj", "{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

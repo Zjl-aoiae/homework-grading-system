@@ -29,7 +29,7 @@
     <ProjectReference Include="..\..\..\Cores\Ricebird.ShortUrls\Ricebird.ShortUrls.csproj" />
     <ProjectReference Include="..\..\..\Cores\Ricebird.Sms\Ricebird.Sms.csproj" />
     <ProjectReference Include="..\..\..\Cores\Ricebird.Wechat\Ricebird.Wechat.csproj" />
-    <ProjectReference Include="..\..\..\Modules\Ricebird.Misc\Ricebird.Misc.csproj" />
+    <ProjectReference Include="..\..\..\Modules\Ricebird.Misc\Ricebird.Homework.csproj" />
     <ProjectReference Include="..\..\..\Modules\Ricebird.Organizations\Ricebird.Organizations.csproj" />
     <ProjectReference Include="..\..\..\Ricebird.Framework\Ricebird.Framework.csproj" />
   </ItemGroup>
