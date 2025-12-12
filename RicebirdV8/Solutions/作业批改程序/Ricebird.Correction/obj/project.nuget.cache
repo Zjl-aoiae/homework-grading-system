@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "G2oeVne3pQg=",
+  "dgSpecHash": "9w1YnJKI4HM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
+  "projectFilePath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\dotnet-homework-grading-system\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\34697\\.nuget\\packages\\anglesharp\\1.2.0\\anglesharp.1.2.0.nupkg.sha512",
     "C:\\Users\\34697\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
