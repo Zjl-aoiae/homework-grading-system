@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "AUNVjiQEC5Y=",
+  "dgSpecHash": "2cul8Abjo/8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
+  "projectFilePath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\34697\\.nuget\\packages\\anglesharp\\1.2.0\\anglesharp.1.2.0.nupkg.sha512",
     "C:\\Users\\34697\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
