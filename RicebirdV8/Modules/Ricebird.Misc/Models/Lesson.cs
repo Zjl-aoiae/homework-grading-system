@@ -1,9 +1,10 @@
-﻿using Ricebird.Framework.DataValidator;
+﻿using Ricebird.Framework.Database;
+using Ricebird.Framework.DataValidator;
 using System.ComponentModel.DataAnnotations;
 
 namespace Ricebird.Homework.Models
 {
-    public class Lesson
+    public class Lesson : ValidateEntity
     {
         #region 数据库字段
 
@@ -29,7 +30,7 @@ namespace Ricebird.Homework.Models
         #region 非数据库字段
         // 可根据需要添加计算属性或后备字段
         #endregion
-        public FluentValidator BuildValidator()
+        public override FluentValidator BuildValidator()
         {
             var fluent = new FluentValidator<Lesson>();
             fluent.AutoRulesByAttributes(); // 自动验证属性标注的规则
