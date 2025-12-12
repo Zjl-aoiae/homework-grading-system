@@ -1,4 +1,5 @@
 ﻿using Ricebird.Framework.Database.Searcher;
+using Ricebird.Homework.Models;
 using Ricebird.Homework.Models.Repositories;
 namespace Ricebird.Homework.Services
 {
@@ -21,7 +22,7 @@ namespace Ricebird.Homework.Services
         #endregion
         public override IQueryable<HomeWorkSearchResult> BuildQuery()
         {
-            IQueryable<> query = repo.DbSet;
+            IQueryable<Models.Homework> query = repo.DbSet;
             // 添加条件
             if (!string.IsNullOrEmpty(HomeworkName))
             {
@@ -39,12 +40,12 @@ namespace Ricebird.Homework.Services
             var finalQuery = query
                 .OrderByDescending(e => e.CreatedOn)
                 .Select(e => new HomeWorkSearchResult(
-                    e.id,
+                    e.Id,
                     e.HomeworkName,
                     e.StartTime,
                     e.EndTime,
-                    e.SubmidNum
-                );
+                    e.SubmitNum
+                ));
             // 投影
             return finalQuery;
         }

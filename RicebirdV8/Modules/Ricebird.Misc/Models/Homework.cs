@@ -10,6 +10,21 @@ namespace Ricebird.Homework.Models
         #region 数据库字段
 
         /// <summary>
+        /// 作业id
+        /// </summary>
+        public int Id { get; set; }
+
+        /// <summary>
+        /// 作业名称
+        /// </summary>
+        public string HomeworkName { get; set; }
+
+        /// <summary>
+        /// 作业创建时间
+        /// </summary>
+        public DateTime CreatedOn {  get; set; }
+
+        /// <summary>
         /// 作业开始时间
         /// </summary>
         public DateTime StartTime { get; set; } = DateTime.Now;
@@ -28,7 +43,7 @@ namespace Ricebird.Homework.Models
         /// <summary>
         /// 已提交数量
         /// </summary>
-        public int SubmittedCount { get; set; } = 0;
+        public int SubmitNum { get; set; } = 0;
 
         #endregion
         #region 非数据库字段
@@ -40,6 +55,7 @@ namespace Ricebird.Homework.Models
             fluent.AutoRulesByAttributes(); // 自动验证属性标注的规则
 
             // 必填字段验证
+            fluent.RuleFor(e => e.HomeworkName).Required("必须填写作业名称");
             fluent.RuleFor(e => e.CourseName).Required("必须填写课程名称");
             fluent.RuleFor(e => e.StartTime).Required("必须指定作业开始时间");
             fluent.RuleFor(e => e.EndTime).Required("必须指定作业结束时间");

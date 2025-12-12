@@ -39,7 +39,7 @@ namespace Ricebird.Homework.Controllers
             var entity = repo.DbSet.FirstOrDefault(e => e.ID == id);
             if (entity == null)
             {
-                return Fail("找不到ID对应的成果");
+                return Fail("找不到ID对应的作业");
             }
 
             return Ok(new
