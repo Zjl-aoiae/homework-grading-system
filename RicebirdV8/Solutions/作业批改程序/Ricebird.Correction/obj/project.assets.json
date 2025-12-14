@@ -5758,24 +5758,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\34697\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\ljr\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
+      "projectUniqueName": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
       "projectName": "Ricebird.Correction",
-      "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
-      "packagesPath": "C:\\Users\\34697\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\obj\\",
+      "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\Ricebird.Correction.csproj",
+      "packagesPath": "C:\\Users\\ljr\\.nuget\\packages\\",
+      "outputPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\34697\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\ljr\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -5789,44 +5784,44 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Clients\\Ricebird.Clients.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Clients\\Ricebird.Clients.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Clients\\Ricebird.Clients.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Clients\\Ricebird.Clients.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Cms\\Ricebird.Cms.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Configuration\\Ricebird.Configuration.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Configuration\\Ricebird.Configuration.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Configuration\\Ricebird.Configuration.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Configuration\\Ricebird.Configuration.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\Ricebird.Diagnostics.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\Ricebird.Diagnostics.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\Ricebird.Diagnostics.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Diagnostics\\Ricebird.Diagnostics.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.FileStorage\\Ricebird.FileStorage.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.FileStorage\\Ricebird.FileStorage.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.FileStorage\\Ricebird.FileStorage.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.FileStorage\\Ricebird.FileStorage.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Scedule\\Ricebird.Scedules.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Scedule\\Ricebird.Scedules.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Scedule\\Ricebird.Scedules.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Scedule\\Ricebird.Scedules.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Security\\Ricebird.Security.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Security\\Ricebird.Security.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Security\\Ricebird.Security.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Security\\Ricebird.Security.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Sms\\Ricebird.Sms.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Sms\\Ricebird.Sms.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Sms\\Ricebird.Sms.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Sms\\Ricebird.Sms.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.Wechat\\Ricebird.Wechat.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Modules\\Ricebird.Misc\\Ricebird.Misc.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Modules\\Ricebird.Misc\\Ricebird.Misc.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Ricebird.Misc.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Ricebird.Misc.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Organizations\\Ricebird.Organizations.csproj"
             },
-            "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
-              "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj"
+            "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
+              "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj"
             }
           }
         }

@@ -1,2 +1,16 @@
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json

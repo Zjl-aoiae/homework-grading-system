@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {}
+    "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {}
   },
   "projects": {
-    "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {
+    "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj": {
       "version": "8.1.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
+        "projectUniqueName": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
         "projectName": "Ricebird.ShortUrls",
-        "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
-        "packagesPath": "C:\\Users\\34697\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\obj\\",
+        "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\Ricebird.ShortUrls.csproj",
+        "packagesPath": "C:\\Users\\ljr\\.nuget\\packages\\",
+        "outputPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Cores\\Ricebird.ShortUrls\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\34697\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\ljr\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -32,8 +28,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
-                "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj"
+              "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
+                "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj"
               }
             }
           }
@@ -98,21 +94,17 @@
         }
       }
     },
-    "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
+    "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj": {
       "version": "8.1.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj",
+        "projectUniqueName": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj",
         "projectName": "Ricebird.Framework",
-        "projectPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj",
-        "packagesPath": "C:\\Users\\34697\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\34697\\Desktop\\作业\\.NET平台\\实验二\\RicebirdV8脚手架\\RicebirdV8\\Ricebird.Framework\\obj\\",
+        "projectPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj",
+        "packagesPath": "C:\\Users\\ljr\\.nuget\\packages\\",
+        "outputPath": "E:\\作业\\大三\\.net\\大作业\\dotnet-homework-grading-system\\RicebirdV8\\Ricebird.Framework\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\34697\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\ljr\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

@@ -170,7 +170,25 @@ const logins : Array<MenuItem> = [
     }
 ];
 
-export default [ ...modules, ...security, ...configurations, ...schedules, ...logins, cms];
+const homework : Array<MenuItem> = [
+    {
+        display: "作业批改",
+        icon: "setting-outlined",
+        name: "Homework",
+        component: BasicLayout,
+        children: [
+            {
+                display: "作业列表",
+                path: "/manage/homework/list",
+                name: "homework-list",
+                component: () =>
+                    import( "@vm/homework/list.vue"),
+            },
+        ]
+    }
+];
+
+export default [ ...modules, ...security, ...configurations, ...schedules, ...logins, cms, ...homework ];
 export {
     dashboard,
     login
