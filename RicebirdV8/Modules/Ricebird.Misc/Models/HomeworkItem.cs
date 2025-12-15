@@ -9,6 +9,12 @@ namespace Ricebird.Homework.Models
         #region 数据库字段
 
         /// <summary>
+        /// 提交作业的id
+        /// </summary>
+        [StringLength(60)]
+        public string id { get; set; } = string.Empty;
+
+        /// <summary>
         /// 提交人姓名
         /// </summary>
         [StringLength(60)]
