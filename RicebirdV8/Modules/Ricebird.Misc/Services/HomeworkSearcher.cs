@@ -3,16 +3,16 @@ using Ricebird.Homework.Models;
 using Ricebird.Homework.Models.Repositories;
 namespace Ricebird.Homework.Services
 {
-    public record HomeWorkSearchResult(
-            int id,
+    public record HomeworkSearchResult(
+            int  id,
             string HomworkName,
             DateTime Starttime,
             DateTime Endtime,
-            int SubmitNum
+            int SubmitCount
             );
 
 
-    public class HomeworkSearcher(HomeworkRepository repo) : AbstractPaginationSearcher<HomeWorkSearchResult>
+    public class HomeworkSearcher(HomeworkRepository repo) : AbstractPaginationSearcher<HomeworkSearchResult>
     {
         // 搜索字段区域
         #region 搜索字段
@@ -20,7 +20,7 @@ namespace Ricebird.Homework.Services
         public DateTime? StartTime { get; set; }
         public DateTime? EndTime { get; set; }
         #endregion
-        public override IQueryable<HomeWorkSearchResult> BuildQuery()
+        public override IQueryable<HomeworkSearchResult> BuildQuery()
         {
             IQueryable<Models.Homework> query = repo.DbSet;
             // 添加条件
@@ -39,7 +39,7 @@ namespace Ricebird.Homework.Services
             // 排序
             var finalQuery = query
                 .OrderByDescending(e => e.CreatedOn)
-                .Select(e => new HomeWorkSearchResult(
+                .Select(e => new HomeworkSearchResult(
                     e.Id,
                     e.HomeworkName,
                     e.StartTime,
