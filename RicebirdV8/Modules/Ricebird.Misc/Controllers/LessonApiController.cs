@@ -1,45 +1,46 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Ricebird.Framework;
-using Ricebird.Framework.Database;
 using Ricebird.Framework.Security;
 using Ricebird.Homework.Models.Repositories;
 using Ricebird.Homework.Services;
 
 namespace Ricebird.Homework.Controllers
 {
-    [Route("~/api/homework/[action]"), ApiGroup("作业管理")]
-    public class HomeApiController(HomeworkRepository repo) : ApiController
+    [Route("~/api/lesson/[action]"), ApiGroup("课程管理")]
+    public class LessonApiController(LessonRepository repo) : ApiController
     {
         #region 数据库基本操作
         /// <summary>
         /// 查询列表接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetHomeworkList()
+        public ActionResult GetLessonItemList()
         {
-            var searcher = Client.FillResolveObject<HomeworkSearcher>();
+            var searcher = Client.FillResolveObject<HomeworkItemSearcher>();
             var (totalRow, page, pageSize, data) = searcher.BuildPaginationData();
             return Ok(new
             {
                 success = true,
                 msg = "",
                 totalRow,
-                page, pageSize, data
+                page,
+                pageSize,
+                data
             });
         }
         /// <summary>
         /// 查询单个实体接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetHomework()
+        public ActionResult GetLessonItem()
         {
             Guid id = Get(nameof(id), Guid.Empty);
 
             var entity = repo.DbSet.FirstOrDefault(e => e.ID == id);
             if (entity == null)
             {
-                return Fail("找不到ID对应的作业");
+                return Fail("找不到ID对应的课程");
             }
 
             return Ok(new
@@ -54,7 +55,7 @@ namespace Ricebird.Homework.Controllers
         /// 保存接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult SaveHomework()
+        public ActionResult SaveLessonItem()
         {
             string[] ignore = ["CreatedOn"];
             var (opera, entity, old) = repo.FillEntityWithOld(Client, ignore);
@@ -79,7 +80,7 @@ namespace Ricebird.Homework.Controllers
         /// 删除接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult RemoveHomework()
+        public ActionResult RemoveLessonItem()
         {
             Guid id = Get(nameof(id), Guid.Empty);
 

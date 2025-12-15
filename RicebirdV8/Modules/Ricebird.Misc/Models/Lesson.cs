@@ -26,6 +26,11 @@ namespace Ricebird.Homework.Models
         [StringLength(60)]
         public string Teacher { get; set; } = string.Empty;
 
+        /// <summary>
+        /// 创建时间
+        /// </summary>
+        public DateTime CreatedOn { get; set; } = DateTime.Now;
+
         #endregion
         #region 非数据库字段
         // 可根据需要添加计算属性或后备字段
