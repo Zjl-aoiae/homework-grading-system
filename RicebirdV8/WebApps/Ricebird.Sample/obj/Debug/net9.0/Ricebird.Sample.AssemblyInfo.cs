@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ricebird.Sample")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad165c5534e6da6ef8ee2598ef0c52075d7aeeb3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ricebird.Sample")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.Sample")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

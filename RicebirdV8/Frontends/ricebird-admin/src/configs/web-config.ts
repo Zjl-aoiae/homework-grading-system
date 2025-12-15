@@ -5,7 +5,7 @@ export interface WebConfig {
 }
 
 const webConfig : WebConfig = {
-    name: "米雀管理系统",
+    name: "作业批改系统",
     requestKey: "access_token",
 }
 
