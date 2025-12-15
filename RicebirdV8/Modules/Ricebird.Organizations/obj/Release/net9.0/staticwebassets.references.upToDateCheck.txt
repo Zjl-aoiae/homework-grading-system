@@ -14,3 +14,7 @@ E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\
 E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
 E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
 E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Cores\Ricebird.Security\obj\Release\net9.0\staticwebassets.build.json
+E:\作业\大三\.net\大作业\dotnet-homework-grading-system\RicebirdV8\Ricebird.Framework\obj\Release\net9.0\staticwebassets.build.json

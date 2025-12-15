@@ -13,17 +13,34 @@
             <a-button type="primary">搜索</a-button>
         </a-space>
         <a-table class="table-area" :columns="columns" :pagination="false"  :data-source="dataSource">
-            </a-table>
+            <template #headerCell="{ column }">
+                <template v-if="column.key === 'operation'">
+                    <span>
+                        <div class="reflush" @click="load" v-if="app.succeed('重新加载菜单')">
+                            <sync-outlined />刷新
+                        </div>
+                    </span>
+                </template>
+            </template>
+            <template #bodyCell="{ column, text, record }">
+                    <template v-if="column.key === 'operation'">
+                        <span class="a-btn" v-if="app.succeed('保存菜单')" @click="editItem(record.ID)">[编辑]</span>
+                        <span class="a-btn" v-if="app.succeed('删除菜单')" @click="removeItem(record.ID)">[删除]</span>
+                    </template>
+            </template>
+        </a-table>
      </div>
 </div>
 </template>
 
 <script setup>
     import axios from '@/axios'
+    import app from '@/app'
+    import { SyncOutlined } from '@ant-design/icons-vue'
     import { ref, reactive } from 'vue'
 
     const dataSource = ref([
-        { ID: "", Name: "作业1", ApiType: "作业类型", AuthorizeLevel: "授权等级" }
+        { ID: "100", Name: "作业1", CreateTime: "2023-01-01", AuthorizeLevel: "授权等级" }
     ]);
     const params = reactive({
         Name: "",
@@ -38,17 +55,64 @@ async function load () {
 }
     const columns = ref([
     {
-        title: "作业名称",
-        dataIndex: "Name",
-        width: 285,
+        title: "作业ID",
+        dataIndex: "ID",
+        width: 100,
     },
     {
-        title: "作业类型",
-        dataIndex: "ApiType",
-        key: "ApiType",
-        width: 150,
+        title: "作业名称",
+        dataIndex: "Name",
+        width: 200,
+    },
+    {
+        title: "创建时间",
+        dataIndex: "CreateTime",
+        key: "CreateTime",
+        width: 200,
+    },
+    {
+        title: "作业开始时间",
+        dataIndex: "StartTime",
+        key: "StartTime",
+        width: 200,
+    },
+    {
+        title: "作业结束时间",
+        dataIndex: "EndTime",
+        key: "EndTime",
+        width: 200,
+    },
+    {
+        title: "课程名称",
+        dataIndex: "CourseName",
+        key: "CourseName",
+        width: 200,
+    },
+    {
+        title: "已提交数量",
+        dataIndex: "SubmitCount",
+        key: "SubmitCount",
+        width: 200,
+    },
+    {
+        title: "操作",
+        dataIndex: "operation",
+        key: "operation",
+        width: 200,
     },
 ]);
+
+async function removeItem(id) {
+    let confirm = await app.modals.removeConfirm("是否要删除此项，该操作无法还原。");
+    if (!confirm) return;
+    let msg = await axios.post("/api/menu/RemoveMenu", { id });
+    if (!msg.success) {
+        message.error(msg.msg);
+    } else {
+        message.success("成功删除");
+    }
+    load(true);
+}
 </script>
 
 <style>
