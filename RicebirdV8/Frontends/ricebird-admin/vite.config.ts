@@ -11,8 +11,8 @@ const env = process.env.NODE_ENV || "development";
 const isProd = env === "production";
 
 const useRemote = false;
-const useHttps = useRemote ? false : false;
-const proxyRemote = useRemote ? "远端地址，不需要http打头" : "localhost:5000";
+const useHttps = useRemote ? false : true;
+const proxyRemote = useRemote ? "远端地址，不需要http打头" : "localhost:7030";
 
 // https://vitejs.dev/config/
 export default defineConfig({

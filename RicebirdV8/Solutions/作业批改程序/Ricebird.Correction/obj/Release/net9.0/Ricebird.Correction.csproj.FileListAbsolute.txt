@@ -242,7 +242,6 @@ C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-ho
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.ShortUrls.staticwebassets.endpoints.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Sms.staticwebassets.endpoints.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Wechat.staticwebassets.endpoints.json
-C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Misc.staticwebassets.endpoints.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Organizations.staticwebassets.endpoints.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\appsettings.Development.json
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\appsettings.json
@@ -415,7 +414,6 @@ C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-ho
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Diagnostics.dll
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.FileStorage.dll
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Framework.dll
-C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Misc.dll
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Organizations.dll
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Scedules.dll
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Security.dll
@@ -432,7 +430,6 @@ C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-ho
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.ShortUrls.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Sms.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Wechat.pdb
-C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Misc.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Organizations.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Framework.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\obj\Release\net9.0\Ricebird.Correction.csproj.AssemblyReference.cache
@@ -464,3 +461,6 @@ C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-ho
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\obj\Release\net9.0\Ricebird.Correction.pdb
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\obj\Release\net9.0\Ricebird.Correction.genruntimeconfig.cache
 C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\obj\Release\net9.0\ref\Ricebird.Correction.dll
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Homework.staticwebassets.endpoints.json
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Homework.dll
+C:\Users\34697\Desktop\作业\.NET平台\实验二\RicebirdV8脚手架\dotnet-homework-grading-system\RicebirdV8\Solutions\作业批改程序\Ricebird.Correction\bin\Release\net9.0\Ricebird.Homework.pdb

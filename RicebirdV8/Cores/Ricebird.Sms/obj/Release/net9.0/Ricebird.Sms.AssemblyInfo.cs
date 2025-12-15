@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("(c) 2023 厦门米雀软件科技有限公司 保留所有权利")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("该库是为米雀框架提供与客户端连接的消息服务")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+d3465272fd5067c9c623f68df43cc71d4a409b59")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+65584fda188ee17ac1288b29727856bc4c42009d")]
 [assembly: System.Reflection.AssemblyProductAttribute("米雀框架V8消息服务")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.Sms")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.1.0.0")]
