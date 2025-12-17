@@ -23,7 +23,7 @@
                 </a-input-group>
                 <a-checkbox v-if="app.succeed('允许查看用户隐私')" v-model:checked="proctected" @change="search">保护用户信息</a-checkbox>
                 <a-button type="primary" @click="search">搜索</a-button>
-            </a-space>
+                </a-space>
             <a-table class="table-area" :pagination="pagination" :data-source="dataSource" @change="onPagination" :columns="columns">
                 <template #headerCell="{ column }">
                     <template v-if="column.key === 'operation'">
