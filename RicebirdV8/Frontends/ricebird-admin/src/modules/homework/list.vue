@@ -6,11 +6,17 @@
                 作业列表
             </div>
         </template>
+        <!-- <template #rightExtra>
+            <div style="display:flex; align-items:center; gap:8px;">
+                <a-button type="primary" @click="editItem(app.GUID_EMPTY)" v-if="app.succeed('保存作业')"><a-icon icon="plus-outlined" /> 添加作业</a-button>
+            </div>
+        </template> -->
     </a-tabs>
      <div class="page-pane no-padding-bottom">
         <a-space class="searcher-area">
             <a-input placeholder="请输入作业名称" class="searcher" v-model:value="params.Name"></a-input> 
             <a-button type="primary">搜索</a-button>
+            <a-button type="primary" @click="editItem(app.GUID_EMPTY)" v-if="app.succeed('保存作业')"><a-icon icon="plus-outlined" /> 添加作业</a-button>
         </a-space>
         <a-table class="table-area" :columns="columns" :pagination="false"  :data-source="dataSource">
             <template #headerCell="{ column }">
@@ -29,6 +35,7 @@
                     </template>
             </template>
         </a-table>
+        <editHomework ref="editorRef" />
      </div>
 </div>
 </template>
@@ -37,6 +44,7 @@
     import axios from '@/axios'
     import app from '@/app'
     import { SyncOutlined } from '@ant-design/icons-vue'
+    import editHomework from './edit-homework/edit-homework.vue';
     import { ref, reactive } from 'vue'
 
     const dataSource = ref([
@@ -111,7 +119,14 @@ async function removeItem(id) {
     } else {
         message.success("成功删除");
     }
-    load(true);
+    load();
+}
+
+const editorRef = ref();
+async function editItem (userId) {
+    if (!editorRef.value || !editorRef.value.showModal) return;
+    await editorRef.value.showModal(userId);
+    await load();
 }
 </script>
 
