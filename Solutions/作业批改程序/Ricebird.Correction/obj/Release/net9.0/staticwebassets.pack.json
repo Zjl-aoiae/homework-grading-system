@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\RicebirdV8\\Solutions\\作业批改程序\\Ricebird.Correction\\obj\\Release\\net9.0\\scopedcss\\projectbundle\\Ricebird.Correction.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Ricebird.Correction.ti7fa0dwla.bundle.scp.css"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.Ricebird.Correction.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.Ricebird.Correction.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.build.Ricebird.Correction.props",
+      "PackagePath": "build\\Ricebird.Correction.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Ricebird.Correction.props",
+      "PackagePath": "buildMultiTargeting\\Ricebird.Correction.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildTransitive.Ricebird.Correction.props",
+      "PackagePath": "buildTransitive\\Ricebird.Correction.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

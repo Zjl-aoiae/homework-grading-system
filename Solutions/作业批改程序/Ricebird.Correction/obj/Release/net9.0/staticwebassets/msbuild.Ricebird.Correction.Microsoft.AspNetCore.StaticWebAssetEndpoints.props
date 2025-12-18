@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Ricebird.Correction/Ricebird.Correction.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Ricebird.Correction.ti7fa0dwla.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1e2DOCQHwlooPxIpb3Xc9cmFLG2qWbzO/3h7fdse1Tk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1137"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221e2DOCQHwlooPxIpb3Xc9cmFLG2qWbzO/3h7fdse1Tk=\u0022"},{"Name":"Last-Modified","Value":"Thu, 18 Dec 2025 15:14:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Ricebird.Correction/Ricebird.Correction.ti7fa0dwla.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Ricebird.Correction.ti7fa0dwla.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ti7fa0dwla"},{"Name":"integrity","Value":"sha256-1e2DOCQHwlooPxIpb3Xc9cmFLG2qWbzO/3h7fdse1Tk="},{"Name":"label","Value":"_content/Ricebird.Correction/Ricebird.Correction.bundle.scp.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1137"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00221e2DOCQHwlooPxIpb3Xc9cmFLG2qWbzO/3h7fdse1Tk=\u0022"},{"Name":"Last-Modified","Value":"Thu, 18 Dec 2025 15:14:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

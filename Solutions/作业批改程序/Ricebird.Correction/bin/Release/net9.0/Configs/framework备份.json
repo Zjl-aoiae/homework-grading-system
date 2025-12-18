@@ -1,0 +1,43 @@
+{
+  "SiteKey": "",
+  "OldKey": "",
+  "Domain": "",
+  "SystemId": "",
+  "Database": {
+    "DataSource": "(localdb)\\MSSQLLocalDB",
+    "Catalog": "myDB",
+    "UserID": "",
+    "Password": "",
+    "UseIntegratedSecurity": true
+  },
+  "DiagnosticsDatabase": {
+    "DataSource": "(localdb)\\MSSQLLocalDB",
+    "Catalog": "myDB",
+    "UserID": "",
+    "Password": "",
+    "UseIntegratedSecurity": true
+  },
+  "WebAssemblyName": "Ricebird.Correction",
+  "EnvironmentName": "Development",
+  "UseHttps": false,
+  "ShowSqlInApi": false,
+  "AlwaysAllowGet": false,
+  "Modules": [
+    "Ricebird.Diagnostics",
+    "Ricebird.Clients",
+    "Ricebird.Configuration",
+    "Ricebird.Scedules",
+    "Ricebird.Organizations",
+    "Ricebird.FileStorage",
+    "Ricebird.Security",
+    "Ricebird.Sms",
+    "Ricebird.Scedules",
+    "Ricebird.ShortUrls",
+    "Ricebird.Wechat",
+    "Ricebird.Cms",
+    "Ricebird.Misc"
+  ],
+  "OptionSaveTo": 0,
+  "SaveKey": "framework"
+}
+//Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=master;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False

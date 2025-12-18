@@ -1,0 +1,24 @@
+{
+  "Version": 1,
+  "Hash": "wCPrPgaFPh9Qe9Q1l1MxzbvsQXmGX9TSv1lWepDwQck=",
+  "Source": "Ricebird.FileStorage",
+  "BasePath": "_content/Ricebird.FileStorage",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "F:\\RicebirdV8\\Ricebird.Framework\\Ricebird.Framework.csproj",
+      "Version": 2,
+      "Source": "Ricebird.Framework",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "Configuration=Release;Platform=AnyCPU",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework;RuntimeIdentifier;SelfContained",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "Configuration=Release;Platform=AnyCPU",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework;RuntimeIdentifier;SelfContained"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
