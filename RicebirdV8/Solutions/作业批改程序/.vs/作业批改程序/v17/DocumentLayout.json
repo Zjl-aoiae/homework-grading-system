@@ -3,6 +3,9 @@
   "WorkspaceRootPath": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Solutions\\\u4F5C\u4E1A\u6279\u6539\u7A0B\u5E8F\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}|..\\..\\Modules\\Ricebird.Misc\\Ricebird.Homework.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\ricebirdv8\\modules\\ricebird.misc\\controllers\\homeworkapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}|..\\..\\Modules\\Ricebird.Misc\\Ricebird.Homework.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\ricebirdv8\\modules\\ricebird.misc\\services\\lessonsearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -25,9 +28,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}|..\\..\\Modules\\Ricebird.Misc\\Ricebird.Homework.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\ricebirdv8\\modules\\ricebird.misc\\controllers\\homeworkitemapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}|..\\..\\Modules\\Ricebird.Misc\\Ricebird.Homework.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\ricebirdv8\\modules\\ricebird.misc\\controllers\\homeworkapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FC15DC5F-665D-3F78-17B2-DAEA39969C9D}|..\\..\\Modules\\Ricebird.Misc\\Ricebird.Homework.csproj|c:\\users\\34697\\desktop\\\u4F5C\u4E1A\\.net\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\ricebirdv8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\ricebirdv8\\modules\\ricebird.misc\\models\\repositories\\homeworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -70,11 +70,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "HomeworkItemRepository.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Models\\Repositories\\HomeworkItemRepository.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Models\\Repositories\\HomeworkItemRepository.cs",
@@ -82,8 +82,7 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Models\\Repositories\\HomeworkItemRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T03:11:10.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T03:11:10.9Z"
             },
             {
               "$type": "Document",
@@ -99,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "LessonSearcher.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Services\\LessonSearcher.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Services\\LessonSearcher.cs",
@@ -107,25 +106,24 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Services\\LessonSearcher.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T02:58:18.222Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T02:58:18.222Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "HomeworkApiController.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Controllers\\HomeworkApiController.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\HomeworkApiController.cs",
               "ToolTip": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Controllers\\HomeworkApiController.cs",
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\HomeworkApiController.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAYwB8AAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-15T02:56:38.447Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "HomeworkItemApiController.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Controllers\\HomeworkItemApiController.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\HomeworkItemApiController.cs",
@@ -133,12 +131,11 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\HomeworkItemApiController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T02:56:20.62Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T02:56:20.62Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "LessonApiController.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Controllers\\LessonApiController.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\LessonApiController.cs",
@@ -146,12 +143,11 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Controllers\\LessonApiController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T02:56:17.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T02:56:17.367Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "HomeworkItemSearcher.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Services\\HomeworkItemSearcher.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Services\\HomeworkItemSearcher.cs",
@@ -159,8 +155,7 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Services\\HomeworkItemSearcher.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAxwBwAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T02:54:06.638Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T02:54:06.638Z"
             },
             {
               "$type": "Document",
@@ -272,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "HomeworkItem.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Models\\HomeworkItem.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Models\\HomeworkItem.cs",
@@ -280,12 +275,11 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Models\\HomeworkItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T06:58:24.714Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-12T06:58:24.714Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Lesson.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Models\\Lesson.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Models\\Lesson.cs",
@@ -293,12 +287,11 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Models\\Lesson.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T06:45:02.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-12T06:45:02.113Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "HomeworkSearcher.cs",
               "DocumentMoniker": "C:\\Users\\34697\\Desktop\\\u4F5C\u4E1A\\.NET\u5E73\u53F0\\\u5B9E\u9A8C\u4E8C\\RicebirdV8\u811A\u624B\u67B6\\dotnet-homework-grading-system\\RicebirdV8\\Modules\\Ricebird.Misc\\Services\\HomeworkSearcher.cs",
               "RelativeDocumentMoniker": "..\\..\\Modules\\Ricebird.Misc\\Services\\HomeworkSearcher.cs",
@@ -306,8 +299,7 @@
               "RelativeToolTip": "..\\..\\Modules\\Ricebird.Misc\\Services\\HomeworkSearcher.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T03:24:18.13Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T03:24:18.13Z"
             },
             {
               "$type": "Document",

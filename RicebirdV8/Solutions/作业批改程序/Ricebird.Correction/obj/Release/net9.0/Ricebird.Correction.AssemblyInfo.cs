@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ricebird.Correction")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89334e156d2bad6b595d09af4169f992b9856414")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4bd280ed2116a38803f61682c3f2c8d758abfb0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ricebird.Correction")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.Correction")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

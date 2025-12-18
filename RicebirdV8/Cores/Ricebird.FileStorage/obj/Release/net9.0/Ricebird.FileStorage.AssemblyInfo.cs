@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("该库是为米雀框架提供 文件服务，附件什么的全部在这里保存管理。")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+89334e156d2bad6b595d09af4169f992b9856414")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+d4bd280ed2116a38803f61682c3f2c8d758abfb0")]
 [assembly: System.Reflection.AssemblyProductAttribute("米雀框架V8文件服务")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.FileStorage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.1.0.0")]
