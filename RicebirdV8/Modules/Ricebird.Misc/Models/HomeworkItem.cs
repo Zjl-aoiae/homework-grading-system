@@ -15,6 +15,12 @@ namespace Ricebird.Homework.Models
         public string id { get; set; } = string.Empty;
 
         /// <summary>
+        /// 接受作业提交的作业名称
+        /// </summary>
+        [StringLength(100)]
+        public string HomeworkName { get; set; } = string.Empty;
+
+        /// <summary>
         /// 提交人姓名
         /// </summary>
         [StringLength(60)]
@@ -65,6 +71,7 @@ namespace Ricebird.Homework.Models
             // 必填字段验证
             fluent.RuleFor(e => e.SubmitterName).Required("必须填写提交人姓名");
             fluent.RuleFor(e => e.ClassName).Required("必须填写班级");
+            fluent.RuleFor(e => e.HomeworkName).Required("必须填写作业名");
             fluent.RuleFor(e => e.Content).Required("必须填写正文内容");
 
             return fluent;

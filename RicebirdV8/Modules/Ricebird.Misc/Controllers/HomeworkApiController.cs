@@ -8,17 +8,17 @@ using Ricebird.Homework.Services;
 
 namespace Ricebird.Homework.Controllers
 {
-    [Route("~/api/lesson/[action]"), ApiGroup("课程管理")]
-    public class lessonApiController(HomeworkRepository repo) : ApiController
+    [Route("~/api/homework/[action]"), ApiGroup("作业管理")]
+    public class HomeworkApiController(HomeworkRepository repo) : ApiController
     {
         #region 数据库基本操作
         /// <summary>
         /// 查询列表接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetLessonList()
+        public ActionResult GetHomeworkList()
         {
-            var searcher = Client.FillResolveObject<LessonSearcher>();
+            var searcher = Client.FillResolveObject<HomeworkSearcher>();
             var (totalRow, page, pageSize, data) = searcher.BuildPaginationData();
             return Ok(new
             {
