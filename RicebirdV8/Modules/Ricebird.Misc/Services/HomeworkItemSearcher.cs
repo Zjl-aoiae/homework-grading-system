@@ -4,7 +4,7 @@ using Ricebird.Homework.Models.Repositories;
 namespace Ricebird.Homework.Services
 {
     public record HomeworkItemSearchResult(
-            string id,
+            Guid id,
             string HomeworkName,
             string SubmitterName,
             string ClassName,
@@ -46,7 +46,7 @@ namespace Ricebird.Homework.Services
             var finalQuery = query
                 .OrderByDescending(e => e.SubmitTime)  // 按提交时间降序排列
         .Select(e => new HomeworkItemSearchResult(
-            e.id,
+            e.ID,
             e.HomeworkName,
             e.SubmitterName,
             e.ClassName,

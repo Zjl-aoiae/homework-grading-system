@@ -35,7 +35,8 @@
     "Ricebird.ShortUrls",
     "Ricebird.Wechat",
     "Ricebird.Cms",
-    "Ricebird.Misc"
+    "Ricebird.Misc",
+    "Ricebird.Homework"
   ],
   "OptionSaveTo": 0,
   "SaveKey": "framework"

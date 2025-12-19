@@ -709,8 +709,8 @@
     "ApiGroup": "\u89D2\u8272\u7BA1\u7406",
     "AuthorizeLevel": 1,
     "Success": {
-      "Count": 8,
-      "TotalEllapsed": 26,
+      "Count": 9,
+      "TotalEllapsed": 27,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1437,8 +1437,8 @@
     "ApiGroup": "\u4EFB\u52A1\u7BA1\u7406",
     "AuthorizeLevel": 1,
     "Success": {
-      "Count": 12,
-      "TotalEllapsed": 141,
+      "Count": 13,
+      "TotalEllapsed": 142,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1521,8 +1521,8 @@
     "ApiGroup": "\u83DC\u5355\u7BA1\u7406",
     "AuthorizeLevel": 4,
     "Success": {
-      "Count": 37,
-      "TotalEllapsed": 250,
+      "Count": 43,
+      "TotalEllapsed": 267,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1639,8 +1639,8 @@
       "SqlUse": 0
     },
     "Failure": {
-      "Count": 11,
-      "TotalEllapsed": 109,
+      "Count": 12,
+      "TotalEllapsed": 110,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1661,8 +1661,8 @@
     "ApiGroup": "\u83DC\u5355\u7BA1\u7406",
     "AuthorizeLevel": 4,
     "Success": {
-      "Count": 26,
-      "TotalEllapsed": 314,
+      "Count": 28,
+      "TotalEllapsed": 315,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1689,8 +1689,8 @@
     "ApiGroup": "\u63A5\u53E3\u548C\u6743\u9650\u7BA1\u7406",
     "AuthorizeLevel": 1,
     "Success": {
-      "Count": 5,
-      "TotalEllapsed": 80,
+      "Count": 6,
+      "TotalEllapsed": 85,
       "UseSqlCount": 0,
       "SqlUse": 0
     },
@@ -1885,8 +1885,8 @@
     "ApiGroup": "\u6570\u636E\u5B57\u5178\u7BA1\u7406",
     "AuthorizeLevel": 1,
     "Success": {
-      "Count": 14,
-      "TotalEllapsed": 162,
+      "Count": 15,
+      "TotalEllapsed": 184,
       "UseSqlCount": 0,
       "SqlUse": 0
     },

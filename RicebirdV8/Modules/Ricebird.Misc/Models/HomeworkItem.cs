@@ -11,8 +11,8 @@ namespace Ricebird.Homework.Models
         /// <summary>
         /// 提交作业的id
         /// </summary>
-        [StringLength(60)]
-        public string id { get; set; } = string.Empty;
+        //[StringLength(60)]
+        //public string id { get; set; } = string.Empty;
 
         /// <summary>
         /// 接受作业提交的作业名称

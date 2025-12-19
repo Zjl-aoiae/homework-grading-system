@@ -6,7 +6,7 @@ namespace Ricebird.Homework.Services
 {
   
     public record LessonSearchResult(
-        string lessonId,
+        Guid id,
         string name,
         string teacher,
         DateTime createdOn
@@ -32,7 +32,7 @@ namespace Ricebird.Homework.Services
             var finalQuery = query
                 .OrderByDescending(e => e.CreatedOn) // 建议按创建时间降序，可根据实际需求调整
                 .Select(e => new LessonSearchResult(
-            e.LessonId, 
+            e.ID, 
             e.LessonName, 
             e.Teacher,
             e.CreatedOn

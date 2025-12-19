@@ -12,7 +12,7 @@ namespace Ricebird.Homework.Models
         /// <summary>
         /// 作业id
         /// </summary>
-        public int Id { get; set; }
+        ///public int Id { get; set; }
 
         /// <summary>
         /// 作业名称
