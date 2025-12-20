@@ -6,11 +6,25 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace Ricebird.Correction.Migrations.App
 {
     /// <inheritdoc />
-    public partial class 添加作业模快 : Migration
+    public partial class 添加作业模块 : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.CreateTable(
+                name: "Course",
+                columns: table => new
+                {
+                    ID = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
+                    CourseName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
+                    Teacher = table.Column<string>(type: "nvarchar(60)", maxLength: 60, nullable: false),
+                    CreatedOn = table.Column<DateTime>(type: "datetime2", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Course", x => x.ID);
+                });
+
             migrationBuilder.CreateTable(
                 name: "Homework",
                 columns: table => new
@@ -46,33 +60,19 @@ namespace Ricebird.Correction.Migrations.App
                 {
                     table.PrimaryKey("PK_HomeworkItem", x => x.ID);
                 });
-
-            migrationBuilder.CreateTable(
-                name: "Lesson",
-                columns: table => new
-                {
-                    ID = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
-                    LessonName = table.Column<string>(type: "nvarchar(100)", maxLength: 100, nullable: false),
-                    Teacher = table.Column<string>(type: "nvarchar(60)", maxLength: 60, nullable: false),
-                    CreatedOn = table.Column<DateTime>(type: "datetime2", nullable: false)
-                },
-                constraints: table =>
-                {
-                    table.PrimaryKey("PK_Lesson", x => x.ID);
-                });
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
+                name: "Course");
+
+            migrationBuilder.DropTable(
                 name: "Homework");
 
             migrationBuilder.DropTable(
                 name: "HomeworkItem");
-
-            migrationBuilder.DropTable(
-                name: "Lesson");
         }
     }
 }

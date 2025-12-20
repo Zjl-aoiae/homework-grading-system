@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Ricebird.Homework.Models
 {
-    public class Lesson : ValidateEntity
+    public class Course : ValidateEntity
     {
         #region 数据库字段
 
@@ -12,13 +12,13 @@ namespace Ricebird.Homework.Models
         /// 课程名
         /// </summary>
         [StringLength(100)]
-        public string LessonName { get; set; } = string.Empty;
+        public string CourseName { get; set; } = string.Empty;
 
         /// <summary>
-        /// 课程 ID （业务标识符，如课程编号）
+        /// 班级
         /// </summary>
         //[StringLength(50)]
-        //public string LessonId { get; set; } = string.Empty;
+        //public string ClassName { get; set; } = string.Empty;
 
         /// <summary>
         /// 任课教师
@@ -37,12 +37,13 @@ namespace Ricebird.Homework.Models
         #endregion
         public override FluentValidator BuildValidator()
         {
-            var fluent = new FluentValidator<Lesson>();
+            var fluent = new FluentValidator<Course>();
             fluent.AutoRulesByAttributes(); // 自动验证属性标注的规则
 
             // 必填字段验证
-            fluent.RuleFor(e => e.LessonName).Required("必须填写课程名");
+            fluent.RuleFor(e => e.CourseName).Required("必须填写课程名");
             fluent.RuleFor(e => e.Teacher).Required("必须填写任课教师");
+            //fluent.RuleFor(e => e.ClassName).Required("必须填写班级名");
 
             return fluent;
         }

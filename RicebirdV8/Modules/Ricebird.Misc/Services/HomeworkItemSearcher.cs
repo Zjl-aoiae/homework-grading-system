@@ -21,7 +21,7 @@ namespace Ricebird.Homework.Services
         public string homewoekName { get; set; } = string.Empty;
         public string submitterName { get; set; } = string.Empty;
         public string className { get; set; } = string.Empty;
-        public DateTime? submitTime { get; set; }
+        public DateTime submitTime { get; set; }= new DateTime(1990,1,1);
         public double score { get; set; }
         #endregion
         public override IQueryable<HomeworkItemSearchResult> BuildQuery()
@@ -36,9 +36,6 @@ namespace Ricebird.Homework.Services
 
             query = query.WhereIf(!string.IsNullOrEmpty(className),
                                  e => e.SubmitterName.Contains(className));
-
-            query = query.WhereIf(submitTime.HasValue,
-                                 e => e.SubmitTime.Date == submitTime.Value.Date);
 
             query = query.WhereIf(score >= 0, 
                          e => e.Score == score);

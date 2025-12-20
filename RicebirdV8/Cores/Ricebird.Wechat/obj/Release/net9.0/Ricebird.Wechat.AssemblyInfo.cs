@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("(c) 2023 厦门米雀软件科技有限公司 保留所有权利")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("该库是为米雀框架提供微信和企业微信连接服务")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+11e4fe3dc595da4e953bff4df2b5d2b8eab8e3fe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+610920c9e827a5d1623cd124097b01601f63a909")]
 [assembly: System.Reflection.AssemblyProductAttribute("米雀框架V8微信服务")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.Wechat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.1.0.0")]

@@ -12,8 +12,8 @@ using Ricebird.Framework.Database;
 namespace Ricebird.Correction.Migrations.App
 {
     [DbContext(typeof(RicebirdContext))]
-    [Migration("20251219081018_添加作业模快")]
-    partial class 添加作业模快
+    [Migration("20251220085622_添加作业模块")]
+    partial class 添加作业模块
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -392,6 +392,30 @@ namespace Ricebird.Correction.Migrations.App
                     b.ToTable("PermanentFile");
                 });
 
+            modelBuilder.Entity("Ricebird.Homework.Models.Course", b =>
+                {
+                    b.Property<Guid>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("CourseName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<DateTime>("CreatedOn")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Teacher")
+                        .IsRequired()
+                        .HasMaxLength(60)
+                        .HasColumnType("nvarchar(60)");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("Course");
+                });
+
             modelBuilder.Entity("Ricebird.Homework.Models.Homework", b =>
                 {
                     b.Property<Guid>("ID")
@@ -467,30 +491,6 @@ namespace Ricebird.Correction.Migrations.App
                     b.HasKey("ID");
 
                     b.ToTable("HomeworkItem");
-                });
-
-            modelBuilder.Entity("Ricebird.Homework.Models.Lesson", b =>
-                {
-                    b.Property<Guid>("ID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<DateTime>("CreatedOn")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("LessonName")
-                        .IsRequired()
-                        .HasMaxLength(100)
-                        .HasColumnType("nvarchar(100)");
-
-                    b.Property<string>("Teacher")
-                        .IsRequired()
-                        .HasMaxLength(60)
-                        .HasColumnType("nvarchar(60)");
-
-                    b.HasKey("ID");
-
-                    b.ToTable("Lesson");
                 });
 
             modelBuilder.Entity("Ricebird.Organizations.Models.Department", b =>
