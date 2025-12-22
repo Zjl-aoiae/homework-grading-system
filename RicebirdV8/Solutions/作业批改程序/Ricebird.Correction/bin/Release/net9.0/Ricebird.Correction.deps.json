@@ -16,7 +16,7 @@
           "Ricebird.Diagnostics": "8.1.0",
           "Ricebird.FileStorage": "8.1.0",
           "Ricebird.Framework": "8.1.0",
-          "Ricebird.Misc": "8.1.0",
+          "Ricebird.Homework": "8.1.0",
           "Ricebird.Organizations": "8.1.0",
           "Ricebird.Scedules": "8.1.0",
           "Ricebird.Security": "8.1.0",
@@ -1271,13 +1271,13 @@
           }
         }
       },
-      "Ricebird.Misc/8.1.0": {
+      "Ricebird.Homework/8.1.0": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "9.0.1",
           "Ricebird.Framework": "8.1.0"
         },
         "runtime": {
-          "Ricebird.Misc.dll": {
+          "Ricebird.Homework.dll": {
             "assemblyVersion": "8.1.0.0",
             "fileVersion": "8.1.0.0"
           }
@@ -2077,7 +2077,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Ricebird.Misc/8.1.0": {
+    "Ricebird.Homework/8.1.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

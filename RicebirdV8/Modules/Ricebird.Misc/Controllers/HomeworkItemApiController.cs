@@ -2,8 +2,9 @@
 using Microsoft.EntityFrameworkCore;
 using Ricebird.Framework;
 using Ricebird.Framework.Security;
-using Ricebird.Homework.Services;
 using Ricebird.Homework.Models.Repositories;
+using Ricebird.Homework.Services;
+using static Microsoft.EntityFrameworkCore.DbLoggerCategory;
 
 namespace Ricebird.Homework.Controllers
 {
@@ -29,6 +30,7 @@ namespace Ricebird.Homework.Controllers
                 data
             });
         }
+        
         /// <summary>
         /// 查询单个实体接口
         /// </summary>

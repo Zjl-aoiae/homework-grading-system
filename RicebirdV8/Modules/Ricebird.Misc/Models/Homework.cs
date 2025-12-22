@@ -12,7 +12,7 @@ namespace Ricebird.Homework.Models
         /// <summary>
         /// 作业id
         /// </summary>
-        public int Id { get; set; }
+        ///public int Id { get; set; }
 
         /// <summary>
         /// 作业名称
@@ -27,12 +27,12 @@ namespace Ricebird.Homework.Models
         /// <summary>
         /// 作业开始时间
         /// </summary>
-        public DateTime StartTime { get; set; } = DateTime.Now;
+        public DateTime StartTime { get; set; } 
 
         /// <summary>
         /// 作业结束时间
         /// </summary>
-        public DateTime EndTime { get; set; } = DateTime.Now;
+        public DateTime EndTime { get; set; } 
 
         /// <summary>
         /// 课程名称

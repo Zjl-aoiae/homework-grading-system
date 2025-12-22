@@ -4,7 +4,7 @@ using Ricebird.Homework.Models.Repositories;
 namespace Ricebird.Homework.Services
 {
     public record HomeworkSearchResult(
-            int  id,
+            Guid  id,
             string HomworkName,
             DateTime Starttime,
             DateTime Endtime,
@@ -17,8 +17,8 @@ namespace Ricebird.Homework.Services
         // 搜索字段区域
         #region 搜索字段
         public string HomeworkName { get; set; } = string.Empty;
-        public DateTime? StartTime { get; set; }
-        public DateTime? EndTime { get; set; }
+        public DateTime StartTime { get; set; } = new DateTime(0001,1,1);
+        public DateTime EndTime { get; set; } = new DateTime(0001,1,1);
         #endregion
         public override IQueryable<HomeworkSearchResult> BuildQuery()
         {
@@ -28,19 +28,13 @@ namespace Ricebird.Homework.Services
             {
                 query = query.Where(e => e.HomeworkName.Contains(HomeworkName));
             }
-            if (StartTime.HasValue)
-            {
-                query = query.Where(e => e.StartTime == StartTime.Value);
-            }
-            if (EndTime.HasValue)
-            {
-                query = query.Where(e => e.EndTime == EndTime.Value);
-            }
+            query = query.Where(e => e.StartTime >= StartTime);
+            query = query.Where(e => e.EndTime >= EndTime);
             // 排序
             var finalQuery = query
                 .OrderByDescending(e => e.CreatedOn)
                 .Select(e => new HomeworkSearchResult(
-                    e.Id,
+                    e.ID,
                     e.HomeworkName,
                     e.StartTime,
                     e.EndTime,

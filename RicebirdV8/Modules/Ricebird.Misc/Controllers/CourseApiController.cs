@@ -7,17 +7,17 @@ using Ricebird.Homework.Services;
 
 namespace Ricebird.Homework.Controllers
 {
-    [Route("~/api/lesson/[action]"), ApiGroup("课程管理")]
-    public class LessonApiController(LessonRepository repo) : ApiController
+    [Route("~/api/course/[action]"), ApiGroup("课程管理")]
+    public class CourseApiController(CourseRepository repo) : ApiController
     {
         #region 数据库基本操作
         /// <summary>
         /// 查询列表接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetLessonItemList()
+        public ActionResult GetCourseItemList()
         {
-            var searcher = Client.FillResolveObject<HomeworkItemSearcher>();
+            var searcher = Client.FillResolveObject<CourseSearcher>();
             var (totalRow, page, pageSize, data) = searcher.BuildPaginationData();
             return Ok(new
             {
@@ -33,7 +33,7 @@ namespace Ricebird.Homework.Controllers
         /// 查询单个实体接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetLessonItem()
+        public ActionResult GetCourse()
         {
             Guid id = Get(nameof(id), Guid.Empty);
 
@@ -55,7 +55,7 @@ namespace Ricebird.Homework.Controllers
         /// 保存接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult SaveLessonItem()
+        public ActionResult SaveCourseItem()
         {
             string[] ignore = ["CreatedOn"];
             var (opera, entity, old) = repo.FillEntityWithOld(Client, ignore);
@@ -80,7 +80,7 @@ namespace Ricebird.Homework.Controllers
         /// 删除接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult RemoveLessonItem()
+        public ActionResult RemoveCourseItem()
         {
             Guid id = Get(nameof(id), Guid.Empty);
 
