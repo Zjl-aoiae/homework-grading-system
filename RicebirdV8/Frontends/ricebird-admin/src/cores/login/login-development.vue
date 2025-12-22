@@ -26,8 +26,11 @@
                         :message="error" />
                     <FastLoginDev @on-select="onSelect" />
                 </a-tab-pane>
+                <a-tab-pane key="tab3" tab="注册账号">
+                    <RegisterForm @on-register-success="handleRegisterSuccess" />
+                </a-tab-pane>
             </a-tabs>
-            <a-row :gutter="16">
+            <a-row :gutter="16" v-if="activeKey !== 'tab3'">
                 <a-col span="15">
                     <a-form-item style="margin-top:24px">
                         <a-button size="large" type="primary" class="login-button" @click="toECard()">厦大统一认证登录</a-button>
@@ -50,6 +53,7 @@ import app from '@/app'
 import { isLogined, setCurrentUser } from '@/cores/security/useCurrentUser'
 import { onMounted, reactive, ref } from 'vue'
 import FastLoginDev from './fast-login-dev.vue'
+import RegisterForm from './register-form.vue'
 
 if (isLogined) {
     app.router.push(dashboard);
@@ -110,12 +114,13 @@ async function onSelect(e, reset) {
     }
 
     reset();
-    // if (!msg.success) {
-    //     setLoginError(msg.msg);
-    // } else {
-    //     setToken(msg.token);
-    //     router.landing();
-    // }
+}
+
+function handleRegisterSuccess(userData) {
+    // 注册成功后自动切换到登录页面并填充账号
+    activeKey.value = "tab1";
+    model.token = userData.token;
+    error.value = "";
 }
 </script>
 
@@ -178,4 +183,5 @@ async function onSelect(e, reset) {
             }
         }
     }
-}</style>
+}
+</style>

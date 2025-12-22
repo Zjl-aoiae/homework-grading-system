@@ -1,7 +1,7 @@
 // 此文件在app.ts前初始化，不允许使用app.ts，axios.js 
 import MenuItem from '@/routers/MenuItem'
 
-const dashboard = "/manage/security/menus"
+const dashboard = "/manage/courses/list"
 const login = '/authen/login';
 
 // 所有layout 都必须延迟调用
@@ -189,6 +189,27 @@ const homework : Array<MenuItem> = [
                 component: () =>
                     import( "@vm/homework/summit_list.vue"),
             },
+            {
+                display: "布置作业",
+                path: "/manage/homework/create",
+                name: "homework-create",
+                component: () =>
+                    import( "@vm/homework/create.vue"),
+            },
+            {
+                display: "管理作业",
+                path: "/manage/homework/manage",
+                name: "homework-manage",
+                component: () =>
+                    import( "@vm/homework/manage.vue"),
+            },
+            {
+                display: "批改作业",
+                path: "/manage/homework/grading-workspace",
+                name: "homework-grading-workspace",
+                component: () =>
+                    import( "@vm/homework/grading-workspace.vue"),
+            },
         ]
     }
 ];
@@ -211,65 +232,65 @@ const _class : Array<MenuItem> = [
         ]
     }
 ];
-// --- 新增：学生管理模块 ---
-const students : Array<MenuItem> = [
-    {
-        display: "学生管理",
-        icon: "user-outlined",
-        name: "student-management",
-        component: BasicLayout,
-        manual: true,
-        children: [
-            {
-                display: "学生列表",
-                path: "/manage/students/list",
-                name: "student-list",
-                component: () =>
-                    import("@vm/student/list.vue"),
-            },
-        ]
-    }
-];
+// // --- 新增：学生管理模块 ---
+// const students : Array<MenuItem> = [
+//     {
+//         display: "学生管理",
+//         icon: "user-outlined",
+//         name: "student-management",
+//         component: BasicLayout,
+//         manual: true,
+//         children: [
+//             {
+//                 display: "学生列表",
+//                 path: "/manage/students/list",
+//                 name: "student-list",
+//                 component: () =>
+//                     import("@vm/student/list.vue"),
+//             },
+//         ]
+//     }
+// ];
 
-// 教师管理模块
-const teachers : Array<MenuItem> = [
-    {
-        display: "教师管理",
-        icon: "user-outlined",
-        name: "TeacherManage",
-        component: BasicLayout,
-        manual: true,
-        children: [
-            {
-                display: "教师列表",
-                path: "/manage/teacher/list",
-                name: "teacher-list",
-                component: () =>
-                    import("@vm/teacher/list.vue"),
-            },
-        ]
-    }
-];
+// // 教师管理模块
+// const teachers : Array<MenuItem> = [
+//     {
+//         display: "教师管理",
+//         icon: "user-outlined",
+//         name: "TeacherManage",
+//         component: BasicLayout,
+//         manual: true,
+//         children: [
+//             {
+//                 display: "教师列表",
+//                 path: "/manage/teacher/list",
+//                 name: "teacher-list",
+//                 component: () =>
+//                     import("@vm/teacher/list.vue"),
+//             },
+//         ]
+//     }
+// ];
 
-// --- 新增:家长管理模块 ---
-const parents : Array<MenuItem> = [
-    {
-        display: "家长管理",
-        icon: "team-outlined",
-        name: "ParentManage",
-        component: BasicLayout,
-        manual: true,
-        children: [
-            {
-                display: "家长列表",
-                path: "/manage/parents/list",
-                name: "parent-list",
-                component: () =>
-                    import("@vm/parent/list.vue"),
-            },
-        ]
-    }
-];
+// // --- 新增:家长管理模块 ---
+// const parents : Array<MenuItem> = [
+//     {
+//         display: "家长管理",
+//         icon: "team-outlined",
+//         name: "ParentManage",
+//         component: BasicLayout,
+//         manual: true,
+//         children: [
+//             {
+//                 display: "家长列表",
+//                 path: "/manage/parents/list",
+//                 name: "parent-list",
+//                 component: () =>
+//                     import("@vm/parent/list.vue"),
+//             },
+//         ]
+//     }
+// ];
 const courses: Array<MenuItem> = [
     {
         display: "课程管理",
@@ -298,9 +319,6 @@ export default [
     ...logins, 
     cms, 
     ...homework, 
-    ...students,
-    ...teachers,
-    ...parents,
     ...courses,
     
 ];

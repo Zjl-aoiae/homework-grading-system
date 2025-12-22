@@ -2,7 +2,7 @@
     <div class="main" id="login-form">
         <a-form id="formLogin" class="user-layout-login" :model="model" ref="formRef">
             <a-tabs v-model:activeKey="activeKey" centered>
-                <a-tab-pane key="tab1" tab="">
+                <a-tab-pane key="tab1" tab="账号登录">
                     <a-alert v-if="error.length" type="error" showIcon style="margin-bottom: 24px;"
                         :message="error" />
                     <a-form-item name="token" :rules="[{ required: true, message: '请输入工号' }]">
@@ -21,8 +21,11 @@
                         </a-input-password>
                     </a-form-item>
                 </a-tab-pane>
+                <a-tab-pane key="tab2" tab="注册账号">
+                    <RegisterForm @on-register-success="handleRegisterSuccess" />
+                </a-tab-pane>
             </a-tabs>
-            <a-row :gutter="16">
+            <a-row :gutter="16" v-if="activeKey === 'tab1'">
                 <a-col span="15">
                     <a-form-item style="margin-top:24px">
                         <a-button size="large" type="primary" class="login-button" @click="toECard()">厦大统一认证登录</a-button>
@@ -44,6 +47,7 @@ import axios from "@/axios"
 import app from '@/app'
 import { isLogined, setCurrentUser } from '@/cores/security/useCurrentUser'
 import { reactive, ref, onMounted } from 'vue'
+import RegisterForm from './register-form.vue'
 
 if (isLogined) {
     app.router.push(dashboard);
@@ -87,6 +91,13 @@ async function login () {
 
 function toECard () {
     
+}
+
+function handleRegisterSuccess(userData) {
+    // 注册成功后自动切换到登录页面并填充账号
+    activeKey.value = "tab1";
+    model.token = userData.token;
+    error.value = "";
 }
 </script>
 
@@ -149,4 +160,5 @@ function toECard () {
             }
         }
     }
-}</style>
+}
+</style>

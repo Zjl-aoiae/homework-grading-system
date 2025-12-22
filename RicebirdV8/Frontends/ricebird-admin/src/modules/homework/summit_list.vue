@@ -7,6 +7,9 @@
                 </div>
             </template>
         </a-tabs>
+        <div style="padding:8px 16px; background:#fafafa; border-bottom:1px solid #f0f0f0;">
+            当前 homeworkId: <strong>{{ route.query.homeworkId || '-' }}</strong>
+        </div>
     <div class="page-pane no-padding-bottom">
         <a-space class="searcher-area">
             <a-input placeholder="请输入作业名称" class="searcher" v-model:value="params.Name"></a-input> 
@@ -16,9 +19,9 @@
             <template #headerCell="{ column }">
                 <template v-if="column.key === 'operation'">
                     <span>
-                        <div class="reflush" @click="load" v-if="app.succeed('重新加载菜单')">
-                            <sync-outlined />刷新
-                        </div>
+                        <a-button type="link" size="small" @click="refreshPage">
+                            <sync-outlined /> 刷新
+                        </a-button>
                     </span>
                 </template>
             </template>
@@ -41,22 +44,72 @@
 </template>
 <script setup>
     import axios from '@/axios'
-    import { ref, reactive } from 'vue'
+    import { ref, reactive, onMounted } from 'vue'
+    import { useRoute } from 'vue-router'
     import app from '@/app'
     import { message } from 'ant-design-vue'
-    const dataSource = ref([
-        { ID: "", Homework_Name: "作业1", ApiType: "作业类型", AuthorizeLevel: "授权等级" }
-    ]);
+    const route = useRoute()
+
+    // 提交列表数据源（默认空，后面会回退到 sampleSubmissions）
+    const dataSource = ref([])
     const params = reactive({
         Name: "",
         Code: "",
+        HomeworkId: "",
         page:1,
         pageSize: 99999
     });
-// 加载作业列表数据
+
+    // 本地示例提交数据，按 homeworkId 映射
+    const sampleSubmissions = {
+        'H-1001-1': [
+            { ID: 'S-1001-1', Homework_Name: '作业 A（C-1001）', SubmitterName: '学生甲', ClassName: '班级1', SubmitTime: '2024-03-02 10:00', RevisionCount: 1, Score: 85 },
+            { ID: 'S-1001-2', Homework_Name: '作业 A（C-1001）', SubmitterName: '学生乙', ClassName: '班级2', SubmitTime: '2024-03-03 12:30', RevisionCount: 2, Score: 90 }
+        ],
+        'H-1001-2': [
+            { ID: 'S-1001-3', Homework_Name: '作业 B（C-1001）', SubmitterName: '学生丙', ClassName: '班级1', SubmitTime: '2024-04-02 09:20', RevisionCount: 0, Score: null }
+        ],
+        'H-1002-1': [
+            { ID: 'S-1002-1', Homework_Name: '作业 A（C-1002）', SubmitterName: '学生丁', ClassName: '班级3', SubmitTime: '2024-02-21 15:00', RevisionCount: 1, Score: 75 }
+        ]
+    }
+
+function refreshPage() {
+    window.location.reload()
+}
+
+    // 加载提交列表数据，若后端不可用则根据 route.query.homeworkId 回退到 sampleSubmissions
+    const apiFailedShown = ref(false)
     async function load () {
-    let msg = await axios.get('/homework/list', params);
-        dataSource.value = msg.data;
+        try {
+            const msg = await axios.get('/homework/submissions', params)
+            if (msg) {
+                const list = msg.data?.list || msg.data || msg
+                if (Array.isArray(list)) {
+                    dataSource.value = list
+                    return
+                }
+                // 非数组视为异常，抛出以触发回退
+                throw new Error('后端返回格式异常')
+            }
+            throw new Error('后端未返回预期数据')
+        } catch (err) {
+            if (!apiFailedShown.value) {
+                message.error('无法连接到后端 API（提交列表），已切换到本地示例数据')
+                console.error('homework summit_list API error:', err)
+                apiFailedShown.value = true
+            }
+        }
+
+        // 回退：如果提供了 homeworkId 查询参数，则尝试用映射的示例数据
+        const hwId = route.query?.homeworkId
+        if (hwId && sampleSubmissions[hwId]) {
+            dataSource.value = sampleSubmissions[hwId]
+            return
+        }
+
+        // 否则保留空列表
+        dataSource.value = []
     }
     
     // 编辑得分相关状态
@@ -143,6 +196,24 @@
     width: 200,
     },
     ]);
+
+onMounted(() => {
+    if (route && route.query && route.query.homeworkId) {
+        params.HomeworkId = route.query.homeworkId
+    }
+    load()
+})
 </script>
 <style>
+</style>
+
+<style>
+.a-link {
+    cursor: pointer;
+    color: #1890ff;
+}
+
+.a-link:hover {
+    color: #40a9ff;
+}
 </style>
