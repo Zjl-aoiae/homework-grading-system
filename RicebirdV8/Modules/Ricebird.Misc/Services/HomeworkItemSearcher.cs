@@ -8,9 +8,10 @@ namespace Ricebird.Homework.Services
             string HomeworkName,
             string SubmitterName,
             string ClassName,
-            DateTime submitTime,
-            int revisionCount,
-            double score
+            DateTime SubmitTime,
+            int RevisionCount,
+            double Score,
+            string Content
             );
 
 
@@ -18,27 +19,29 @@ namespace Ricebird.Homework.Services
     {
         // 搜索字段区域
         #region 搜索字段
-        public string homewoekName { get; set; } = string.Empty;
-        public string submitterName { get; set; } = string.Empty;
-        public string className { get; set; } = string.Empty;
-        public DateTime submitTime { get; set; }= new DateTime(1990,1,1);
-        public double score { get; set; }
+        public string HomeworkName { get; set; } = string.Empty;
+        public string SubmitterName { get; set; } = string.Empty;
+        public string ClassName { get; set; } = string.Empty;
+        public DateTime SubmitTime { get; set; }= new DateTime(1990,1,1);
+        public double Score { get; set; }
         #endregion
         public override IQueryable<HomeworkItemSearchResult> BuildQuery()
         {
             IQueryable<HomeworkItem> query = repo.DbSet;
             // 添加搜索条件
-            query = query.WhereIf(!string.IsNullOrEmpty(homewoekName),
-                                 e => e.HomeworkName.Contains(homewoekName));
+            if(string.IsNullOrEmpty(HomeworkName))
+                Console.WriteLine("empty");
+            query = query.WhereIf(!string.IsNullOrEmpty(HomeworkName),
+                                 e => e.HomeworkName==HomeworkName);
 
-            query = query.WhereIf(!string.IsNullOrEmpty(submitterName),
-                                 e => e.SubmitterName.Contains(submitterName));
+            query = query.WhereIf(!string.IsNullOrEmpty(SubmitterName),
+                                 e => e.SubmitterName==SubmitterName);
 
-            query = query.WhereIf(!string.IsNullOrEmpty(className),
-                                 e => e.SubmitterName.Contains(className));
+            query = query.WhereIf(!string.IsNullOrEmpty(ClassName),
+                                 e => e.ClassName==ClassName);
 
-            query = query.WhereIf(score >= 0, 
-                         e => e.Score == score);
+            query = query.WhereIf(Score >= 0, 
+                         e => e.Score >= Score);
             // 排序并投影到搜索结果类型
             var finalQuery = query
                 .OrderByDescending(e => e.SubmitTime)  // 按提交时间降序排列
@@ -49,7 +52,8 @@ namespace Ricebird.Homework.Services
             e.ClassName,
             e.SubmitTime,
             e.RevisionCount,
-            e.Score
+            e.Score,
+            e.Content
         ));
             return finalQuery;
         }

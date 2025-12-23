@@ -5,9 +5,9 @@ namespace Ricebird.Homework.Services
 {
     public record HomeworkSearchResult(
             Guid  id,
-            string HomworkName,
-            DateTime Starttime,
-            DateTime Endtime,
+            string HomeworkName,
+            DateTime StartTime,
+            DateTime EndTime,
             int SubmitCount
             );
 
@@ -18,7 +18,7 @@ namespace Ricebird.Homework.Services
         #region 搜索字段
         public string HomeworkName { get; set; } = string.Empty;
         public DateTime StartTime { get; set; } = new DateTime(0001,1,1);
-        public DateTime EndTime { get; set; } = new DateTime(0001,1,1);
+        public DateTime EndTime { get; set; } = new DateTime(9999,1,1);
         #endregion
         public override IQueryable<HomeworkSearchResult> BuildQuery()
         {
@@ -29,7 +29,7 @@ namespace Ricebird.Homework.Services
                 query = query.Where(e => e.HomeworkName.Contains(HomeworkName));
             }
             query = query.Where(e => e.StartTime >= StartTime);
-            query = query.Where(e => e.EndTime >= EndTime);
+            query = query.Where(e => e.EndTime <= EndTime);
             // 排序
             var finalQuery = query
                 .OrderByDescending(e => e.CreatedOn)

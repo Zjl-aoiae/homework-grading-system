@@ -15,7 +15,7 @@ namespace Ricebird.Homework.Controllers
         /// 查询列表接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult GetCourseItemList()
+        public ActionResult GetCourseList()
         {
             var searcher = Client.FillResolveObject<CourseSearcher>();
             var (totalRow, page, pageSize, data) = searcher.BuildPaginationData();
@@ -55,7 +55,7 @@ namespace Ricebird.Homework.Controllers
         /// 保存接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult SaveCourseItem()
+        public ActionResult SaveCourse()
         {
             string[] ignore = ["CreatedOn"];
             var (opera, entity, old) = repo.FillEntityWithOld(Client, ignore);
@@ -80,7 +80,7 @@ namespace Ricebird.Homework.Controllers
         /// 删除接口
         /// </summary>
         /// <returns></returns>
-        public ActionResult RemoveCourseItem()
+        public ActionResult RemoveCourse()
         {
             Guid id = Get(nameof(id), Guid.Empty);
 

@@ -12,7 +12,7 @@ const isProd = env === "production";
 
 const useRemote = false;
 const useHttps = useRemote ? false : true;
-const proxyRemote = useRemote ? "远端地址，不需要http打头" : "10.32.64.239:7030";
+const proxyRemote = useRemote ? "远端地址，不需要http打头" : "192.168.10.132:7030";
 
 // https://vitejs.dev/config/
 export default defineConfig({

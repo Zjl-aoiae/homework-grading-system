@@ -48,7 +48,7 @@ namespace Ricebird.Security.Controllers
                 Client.Logger.User.SignInUser(Client, data);
                 Response.Cookies.Append(ConstKeys.AuthenticationKey, token);
             }
-
+            //Console.WriteLine("Token:-----------("+token);
             return Ok(new
             {
                 success,

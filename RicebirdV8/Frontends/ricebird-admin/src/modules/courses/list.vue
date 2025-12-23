@@ -8,9 +8,7 @@
         </template>
         <template #rightExtra>
             <div style="display:flex; align-items:center; gap:8px;">
-                <a-button type="primary" @click="editItem(app.GUID_EMPTY)" v-if="app.succeed('保存课程')">
-                    <a-icon icon="plus-outlined" /> 添加课程
-                </a-button>
+                <a-button type="primary" @click="editItem(app.GUID_EMPTY)" v-if="app.succeed('保存课程')"></a-button>
             </div>
         </template>
     </a-tabs>
@@ -18,16 +16,12 @@
         <a-space class="searcher-area">
             <a-input placeholder="请输入课程名称" class="searcher" v-model:value="params.name"></a-input>
             <a-input placeholder="请输入教师名" class="searcher" v-model:value="params.teacher"></a-input>
-            <a-date-picker 
-                placeholder="选择创建日期" 
-                style="width: 180px" 
-                v-model:value="params.createdOn"
-                format="YYYY-MM-DD"
-            />
+            
+            <a-button type="primary" @click="editItem()">新增</a-button>
             <a-button type="primary" @click="load">搜索</a-button>
             <a-button @click="resetSearch">重置</a-button>
+
         </a-space>
-        <!-- 已移除顶部测试按钮 -->
         <a-table 
             class="table-area" 
             :columns="columns" 
@@ -47,11 +41,8 @@
                 </template>
             </template>
             <template #bodyCell="{ column, text, record }">
-                <template v-if="column.key === 'CourseName'">
-                    <span class="a-link" @click="openHomework(record.id || record.ID)">{{ record.CourseName }}</span>
-                </template>
                 <template v-if="column.key === 'createdOn'">
-                    {{ formatDate(record.createdOn) }}
+                    {{ record.createdOn}}
                 </template>
                 <template v-if="column.key === 'operation'">
                     <span class="a-btn" v-if="app.succeed('保存课程')" @click="editItem(record.id || record.ID)">[编辑]</span>
@@ -59,7 +50,12 @@
                 </template>
             </template>
         </a-table>
-        <editCourse ref="editorRef" @success="load" />
+        <editCourse 
+            :visible="isEditorVisible" 
+            :course-id="editorCourseId" 
+            @update:visible="isEditorVisible = $event" 
+            @success="load" 
+        />
     </div>
 </div>
 </template>
@@ -74,13 +70,19 @@ import { ref, reactive, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import dayjs from 'dayjs'
 
+// 控制编辑弹窗显示/隐藏（默认隐藏）
+const isEditorVisible = ref(false)
+// 存储当前要编辑的课程ID（新增时为空）
+const editorCourseId = ref('')
+
 // 数据源（初始示例数据，便于本地展示和测试）
 const dataSource = ref([
-    { id: 'C-1001', CourseName: '课程 C-1001', Teacher: '张三', createdOn: '2024-01-10T10:00:00' },
-    { id: 'C-1002', CourseName: '课程 C-1002', Teacher: '李四', createdOn: '2024-02-05T14:30:00' },
-    { ID: 'C-2001', CourseName: '课程 C-2001', Teacher: '王五', createdOn: '2023-12-01T08:00:00' }
+    { id: 'C-1001', CourseName: '课程 C-1001', Teacher: '张三', createdOn: '2024-01-10' },
+    { id: 'C-1002', CourseName: '课程 C-1002', Teacher: '李四', createdOn: '2024-02-05' },
+    { id: 'C-2001', CourseName: '课程 C-2001', Teacher: '王五', createdOn: '2023-12-01' }
 ])
 const loading = ref(false)
+const router = useRouter()
 
 // 搜索参数 - 根据后端接口定义
 const params = reactive({
@@ -103,13 +105,13 @@ const pagination = reactive({
 const columns = ref([
     {
         title: "课程名称",
-        dataIndex: "CourseName",
+        dataIndex: "name",
         key: "CourseName",
         width: 200,
     },
     {
         title: "任课教师",
-        dataIndex: "Teacher",
+        dataIndex: "teacher",
         key: "Teacher",
         width: 150,
     },
@@ -128,22 +130,21 @@ const columns = ref([
     },
 ])
 
-const router = useRouter()
 
-function openHomework(courseId) {
-    if (!courseId) return
-    router.push({ name: 'homework-list', query: { courseId } })
-}
+// function openHomework(courseId) {
+//     if (!courseId) return
+//     router.push({ name: 'homework-list', query: { courseId } })
+// }
 
-// 格式化日期
-function formatDate(dateStr) {
-    if (!dateStr) return '-'
-    try {
-        return dayjs(dateStr).format('YYYY-MM-DD HH:mm:ss')
-    } catch {
-        return dateStr
-    }
-}
+// // 格式化日期
+// function formatDate(dateStr) {
+//     if (!dateStr) return '-'
+//     try {
+//         return dayjs(dateStr).format('YYYY-MM-DD')
+//     } catch {
+//         return dateStr
+//     }
+// }
 
 // 加载课程列表数据
 async function load() {
@@ -160,11 +161,11 @@ async function load() {
         let msg = await axios.get('/api/course/GetCourseList', {
             params: queryParams
         })
-        
         if (msg.success) {
             // 处理返回的数据
             const list = msg.data?.list || msg.data || []
             dataSource.value = list
+            console.log('后端返回的原始数据：', list);
             
             // 前端分页处理
             pagination.total = list.length
@@ -174,9 +175,9 @@ async function load() {
         }
     } catch (error) {
         // 请求失败时暂不弹出错误提示，保留现有示例数据以便本地测试
-        // message.error('请求失败')
-        // console.error(error)
-        // dataSource.value = []
+        message.error('请求失败')
+        console.error(error)
+        dataSource.value = []
     } finally {
         loading.value = false
     }
@@ -218,10 +219,9 @@ async function removeItem(id) {
 }
 
 // 编辑/添加课程
-const editorRef = ref()
 async function editItem(courseId) {
-    if (!editorRef.value || !editorRef.value.showModal) return
-    await editorRef.value.showModal(courseId)
+  editorCourseId.value = courseId // 传递课程ID
+  isEditorVisible.value = true // 显示弹窗
 }
 
 // 页面挂载时加载数据

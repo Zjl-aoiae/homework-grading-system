@@ -3,7 +3,7 @@
         <a-tabs>
             <template #leftExtra>
                 <div class="page-title-area">
-                    新闻编辑
+                    作业提交
                 </div>
             </template>
             <a-tab-pane key="1" tab="编辑页面">
@@ -52,7 +52,7 @@
                 <a-card>
                     <a-form layout="vertical">
                         <h1>基本信息</h1>
-                        <a-form-item label="作者">
+                        <a-form-item label="提交人">
                             <a-input v-model:value="article.Author" />
                         </a-form-item>
                         <a-form-item label="发布时间">
