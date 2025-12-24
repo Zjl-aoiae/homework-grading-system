@@ -11,7 +11,8 @@ namespace Ricebird.Homework.Services
             DateTime SubmitTime,
             int RevisionCount,
             double Score,
-            string Content
+            string Content,
+            string TeacherComment
             );
 
 
@@ -53,7 +54,8 @@ namespace Ricebird.Homework.Services
             e.SubmitTime,
             e.RevisionCount,
             e.Score,
-            e.Content
+            e.Content,
+            e.TeacherComment
         ));
             return finalQuery;
         }

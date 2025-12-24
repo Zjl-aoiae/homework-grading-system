@@ -9,11 +9,11 @@
 		<TargetFramework>net9.0</TargetFramework>
 		<Version>8.1.0</Version>
 		<OutputType>Library</OutputType>
-		<Company>厦门米雀软件科技有限公司</Company>
-		<Authors>黄玺</Authors>
+		<Company>厦门XX科技有限公司</Company>
+		<Authors>赵家乐</Authors>
 		<Product>米雀框架V8客户端</Product>
 		<Description>该库是为米雀框架提供客户端服务</Description>
-<Copyright>(c) 2023 厦门米雀软件科技有限公司 保留所有权利</Copyright>
+<Copyright>(c) 2025 厦门XX软件科技有限公司 保留所有权利</Copyright>
 <Title>米雀框架V8</Title>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>

@@ -222,7 +222,7 @@ const scoreTypeOptions = [
 ]
 
 // 评语
-const comment = ref('')
+const comment = ref(props.record.TeacherComment || '')
 
 // 作业内容
 const homeworkContent = ref(props.record.Content || `### 作业详情

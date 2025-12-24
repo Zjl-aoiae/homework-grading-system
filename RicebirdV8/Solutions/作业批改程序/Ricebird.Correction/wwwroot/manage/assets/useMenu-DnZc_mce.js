@@ -1,0 +1,1 @@
+import{B as a}from"./index-Dq92ivlm.js";import{c as e}from"./DataSource-D2-rhfqw.js";let{dataSource:t,loadTree:r,createDataSource:o}=e(async function(){return(await a.post("/api/menu/GetMenuItems")).data});export{o as c,t as d,r as l};

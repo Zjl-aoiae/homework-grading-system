@@ -1,1 +1,0 @@
-import{j as t,r as s,c as e,o as a,w as r,a6 as o}from"./index-Ci_UKLKF.js";const l={__name:"no-permission",props:{title:{type:String,default:"当前身份无法访问此页面，请尝试切换身份或页面"}},setup(l){const n=l;return t(),(t,l)=>{const i=s("a-result");return a(),e(i,{title:n.title},{default:r(()=>[o(t.$slots,"default")]),_:3},8,["title"])}}};export{l as default};

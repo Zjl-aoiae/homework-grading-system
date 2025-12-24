@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/useDepartment-DBBLJf9N.js","assets/index-U8M3D8p5.js","assets/index-DvA-oAst.css","assets/DataSource-7w6AhieB.js"])))=>i.map(i=>d[i]);
+import{a9 as t,k as a,o as e,t as s,u as r,a7 as p}from"./index-U8M3D8p5.js";const n={__name:"depart-span",props:{id:{type:String,required:!0}},async setup(n){let i,o,{getDepart:u}=([i,o]=t(()=>p(()=>import("./useDepartment-DBBLJf9N.js"),__vite__mapDeps([0,1,2,3]))),i=await i,o(),i);const _=u(n.id);return(t,p)=>(e(),a("span",null,s(r(_)?r(_).title:""),1))}};export{n as default};

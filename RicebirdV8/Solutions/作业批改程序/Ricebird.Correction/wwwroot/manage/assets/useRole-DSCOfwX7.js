@@ -1,0 +1,1 @@
+import{B as e}from"./index-BBSqCZ5g.js";import{c as t}from"./DataSource-DWJX7nLM.js";let{flatTree:a,dataSource:r,loadTree:o}=t(async function(){return(await e.post("/api/roles/GetRoleSchemas")).data});function i(e){return"00000000-0000-0000-0000-000000000000"===e?{title:"所有部门",setFor:0}:a.find(t=>t.key===e)}export{r as dataSource,a as flatTree,i as getRole,o as loadTree};

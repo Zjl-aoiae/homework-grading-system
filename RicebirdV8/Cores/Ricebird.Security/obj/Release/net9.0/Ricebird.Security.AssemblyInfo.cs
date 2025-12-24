@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("(c) 2023 厦门米雀软件科技有限公司 保留所有权利")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("该库是为米雀框架提供权限验证服务")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.1.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+3607b2454b5dffb832ab026b5847aead1ec64beb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.1.0+602c0a5b55b77b72ab0b4d755a82c93082360024")]
 [assembly: System.Reflection.AssemblyProductAttribute("米雀框架V8权限验证服务")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ricebird.Security")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.1.0.0")]

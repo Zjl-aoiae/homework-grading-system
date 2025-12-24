@@ -17,7 +17,7 @@
             <a-input placeholder="请输入作业名称" class="searcher" v-model:value="params.HomeworkName"></a-input>
             <a-date-picker placeholder="开始时间" v-model:value="params.StartTime" style="width:100%" />
             <a-date-picker placeholder="结束时间" v-model:value="params.EndTime" style="width:100%" />            
-            <a-button type="primary" @click="editItem()">新增</a-button>
+            <a-button type="primary" @click="editItem('')">新增</a-button>
             <a-button type="primary" @click="load">搜索</a-button>
             <a-button @click="resetSearch">重置</a-button>
 
@@ -50,8 +50,8 @@
         </a-table>
         <editHomework 
             :visible="isEditorVisible" 
-            :homework-id="editorHomeworkId" 
-            @update:visible="isEditorVisible = $event" 
+            :HomeworkId="editorHomeworkId" 
+            @update:visible="isEditorVisible = $event"  
             @success="load" 
         />
     </div>
@@ -62,7 +62,7 @@
     import axios from '@/axios'
     import app from '@/app'
     import { SyncOutlined } from '@ant-design/icons-vue'
-    import { message } from 'ant-design-vue'
+    import { Empty, message } from 'ant-design-vue'
     import editHomework from './edit-homework/edit-homework.vue';
     import { ref, reactive, onMounted } from 'vue'
     import { useRoute, useRouter } from 'vue-router'
@@ -225,8 +225,9 @@
 
     // 编辑/添加作业
     async function editItem(homeworkId) {
-    editorHomeworkId.value = homeworkId // 传递作业ID
-    isEditorVisible.value = true // 显示弹窗
+        editorHomeworkId.value = homeworkId // 传递作业ID
+        isEditorVisible.value = true // 显示弹窗
+
     }
 
     // 页面挂载时加载数据

@@ -146,12 +146,12 @@ function refreshPage() {
     const scoreValue = ref(0)
 
     function goToDetail(record) {
-    if (!record) {
-        message.warning('暂无作业详情数据');
-        return;
-    }
-    currentRecord.value = record; // 存储当前条目详情
-    detailModalOpen.value = true; // 打开弹窗
+        if (!record) {
+            message.warning('暂无作业详情数据');
+            return;
+        }
+        currentRecord.value = record; // 存储当前条目详情
+        detailModalOpen.value = true; // 打开弹窗
     }
     const columns = ref([
     {

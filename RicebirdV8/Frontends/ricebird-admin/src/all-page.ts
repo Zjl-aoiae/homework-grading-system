@@ -203,19 +203,26 @@ const homework : Array<MenuItem> = [
                 component: () =>
                     import( "@vm/homework/manage.vue"),
             },
+            // {
+            //     display: "批改作业",
+            //     path: "/manage/homework/grading-workspace",
+            //     name: "homework-grading-workspace",
+            //     component: () =>
+            //         import( "@vm/homework/grading-workspace.vue"),
+            // },
             {
-                display: "批改作业",
-                path: "/manage/homework/grading-workspace",
-                name: "homework-grading-workspace",
-                component: () =>
-                    import( "@vm/homework/grading-workspace.vue"),
-            },
-            {
-                display: "提交作业",
+                display: "提交作业列表（学生）",
                 path: "/manage/homework/summit_list_student",
                 name: "homework-summit_list_student",
                 component: () =>
                     import( "@vm/homework/summit_list_student.vue"),
+            },
+            {
+                display: "提交作业",
+                path: "/manage/homework/summit",
+                name: "homework-summit",
+                component: () =>
+                    import( "@vm/homework/summit.vue"),
             },
             {
                 display: "作业列表(学生)",

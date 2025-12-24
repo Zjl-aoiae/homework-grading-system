@@ -17,7 +17,7 @@
             <a-input placeholder="请输入课程名称" class="searcher" v-model:value="params.name"></a-input>
             <a-input placeholder="请输入教师名" class="searcher" v-model:value="params.teacher"></a-input>
             
-            <a-button type="primary" @click="editItem()">新增</a-button>
+            <!-- <a-button type="primary" @click="editItem()">新增</a-button> -->
             <a-button type="primary" @click="load">搜索</a-button>
             <a-button @click="resetSearch">重置</a-button>
 
@@ -45,8 +45,8 @@
                     {{ record.createdOn}}
                 </template>
                 <template v-if="column.key === 'operation'">
-                    <span class="a-btn" v-if="app.succeed('保存课程')" @click="editItem(record.id || record.ID)">[编辑]</span>
-                    <span class="a-btn" v-if="app.succeed('删除课程')" @click="removeItem(record.id || record.ID)">[删除]</span>
+                    <!-- <span class="a-btn" v-if="app.succeed('保存课程')" @click="editItem(record.id || record.ID)">[编辑]</span>
+                    <span class="a-btn" v-if="app.succeed('删除课程')" @click="removeItem(record.id || record.ID)">[删除]</span> -->
                 </template>
             </template>
         </a-table>

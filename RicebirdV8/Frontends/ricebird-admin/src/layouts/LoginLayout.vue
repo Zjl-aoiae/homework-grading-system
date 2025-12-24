@@ -19,7 +19,7 @@
         <div class="footer">
           <div class="copyright">
             <div>本平台为互联网非涉密平台，严禁处理、传输国家秘密</div>
-            &copy; 2025 <a target="_blank" href="javascript:;">厦门米雀网络科技有限公司</a>
+            &copy; 2025 <a target="_blank" href="javascript:;">厦门XX网络科技有限公司</a>
           </div>
         </div>
       </div>

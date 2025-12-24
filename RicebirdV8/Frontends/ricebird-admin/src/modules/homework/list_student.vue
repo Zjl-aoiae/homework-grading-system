@@ -1,5 +1,5 @@
 <template>
-<div id="course-list" class="tab-page-container">
+<div id="list-student" class="tab-page-container">
     <a-tabs>
         <template #leftExtra>
             <div class="page-title-area">
@@ -34,21 +34,21 @@
                 <template v-if="column.key === 'operation'">
                     <span>
                         <div class="reflush" @click="load">
-                            <sync-outlined />刷新
+                            <SyncOutlined />刷新
                         </div>
                     </span>
                 </template>
             </template>
             <template #bodyCell="{ column, text, record }">
                 <template v-if="column.key === 'operation'">
-                    <span class="a-btn"  @click="goToSubmitList(record)">[提交]</span>
-                    
+                    <span class="a-btn"  @click="goToSubmit(record)">[提交]</span>
+                    <span class="a-btn"  @click="goToSubmitList(record)">[详情]</span>
                 </template>
             </template>
         </a-table>
         <editHomework 
             :visible="isEditorVisible" 
-            :homework-id="editorHomeworkId" 
+            :HomeworkId="editorHomeworkId" 
             @update:visible="isEditorVisible = $event" 
             @success="load" 
         />
@@ -63,8 +63,8 @@
     import { message } from 'ant-design-vue'
     import { ref, reactive, onMounted } from 'vue'
     import { useRoute, useRouter } from 'vue-router'
-    
-    // 控制编辑弹窗显示/隐藏（默认隐藏）
+    import summit from './summit.vue';
+    import editHomework from './edit-homework/edit-homework.vue';
     const isEditorVisible = ref(false)
     // 存储当前要编辑的作业ID（新增时为空）
     const editorHomeworkId = ref('')
@@ -138,6 +138,22 @@
     ]);
 
     // 跳转至作业提交页
+    const goToSubmit = async (record) => {
+        console.log(record.HomeworkName);
+        if (!record || !record.HomeworkName) {
+            message.warning('作业名称为空，无法跳转！');
+            return;
+        }
+        // 跳转至提交作业列表页
+        await router.push({
+            path: '/manage/homework/summit', // 请替换为提交作业页面的真实路由
+            query: {
+                HomeworkName: record.HomeworkName,
+            }
+        });
+    }
+
+    // 跳转至作业详情页
     const goToSubmitList = async (record) => {
         console.log(record.HomeworkName);
         if (!record || !record.HomeworkName) {
@@ -152,6 +168,7 @@
             }
         });
     }
+
 
     // 加载作业列表数据
     async function load () {
@@ -203,6 +220,8 @@
         load()
     }
     
+    
+
     // 页面挂载时加载数据
     onMounted(() => {
         load()
